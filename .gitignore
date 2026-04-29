@@ -1,0 +1,35 @@
+# 환경변수 (실제 키 포함 가능 — 절대 커밋 금지)
+.env
+
+# SQLite DB (시드 데이터 포함)
+*.db
+*.sqlite3
+
+# 업로드된 파일 (웹쉘 등 위험 파일 포함 가능)
+uploads/*
+!uploads/.gitkeep
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 가상환경
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 로그
+*.log
